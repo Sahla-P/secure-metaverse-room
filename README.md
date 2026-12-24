@@ -52,7 +52,8 @@ https://github.com/user-attachments/assets/75131a97-a065-4341-9dbd-9b26150be604
 <img width="407" height="257" alt="Screenshot 2026-12-24 123147" src="https://github.com/user-attachments/assets/de76d511-19d2-4f7e-97bc-6a59ab98c106" />
 
 ### Login rate Limiting
-<img width="358" height="341" alt="Screenshot 2026-12-24 123422" src="https://github.com/user-attachments/assets/a62b8a80-611c-4bfc-a1e9-f67c9025c8d9" />
+<img width="588" height="398" alt="Screenshot 2026-12-24 173330" src="https://github.com/user-attachments/assets/69e51ab2-0b7f-4645-af02-939ce005480e" />
+
 
 ### Dependency Audit
 <img width="361" height="247" alt="Screenshot 2026-12-24 123521" src="https://github.com/user-attachments/assets/b9a02e2a-bf61-4664-873f-1863c32fe771" />
