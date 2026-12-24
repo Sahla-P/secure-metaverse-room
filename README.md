@@ -14,7 +14,7 @@ A multiplayer 3D room in the browser, controlled by hand gestures, with login an
 | Gesture | Action |
 | --- | --- |
 | Index finger up | Forward |
-| Thumbs up | Turn left |
+| Two Fingers (V) | Turn left |
 | Fist | Turn right |
 | Open palm | Stop |
 
