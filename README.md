@@ -35,3 +35,8 @@ A multiplayer 3D room in the browser, controlled by hand gestures, with login an
 
 ## Limitations
 The passphrase must be shared safely, and users must trust the server to deliver unaltered page code.
+
+## Demo
+https://github.com/user-attachments/assets/75131a97-a065-4341-9dbd-9b26150be604
+
+
